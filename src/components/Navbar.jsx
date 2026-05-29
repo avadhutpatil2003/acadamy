@@ -246,18 +246,17 @@ export default function Navbar() {
           </div>
 
 
-          <a href="/#contact" className="px-4 py-2 text-slate-600 hover:text-blue-600 font-semibold text-sm transition-colors rounded-full hover:bg-blue-50 whitespace-nowrap">
-            Contact Us
-          </a>
         </div>
 
         {/* Right Side */}
         <div className="flex items-center gap-3">
-          {/* Portal Login Button */}
-          <Link to="/admin" className="hidden sm:flex items-center gap-2 px-6 py-2.5 bg-slate-900 text-white rounded-full font-bold text-sm hover:bg-blue-600 transition-all duration-300 shadow-lg hover:shadow-blue-200 hover:-translate-y-0.5 whitespace-nowrap">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
-            Portal Login
-          </Link>
+          {/* Contact Us Button */}
+          <a href="/#contact" className="hidden sm:flex items-center gap-2 px-6 py-2.5 bg-blue-600 text-white rounded-full font-bold text-sm hover:bg-blue-700 transition-all duration-300 shadow-lg shadow-blue-600/25 hover:-translate-y-0.5 whitespace-nowrap">
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+            Contact Us
+          </a>
 
           {/* Mobile Hamburger */}
           <button
@@ -362,12 +361,6 @@ export default function Navbar() {
           <a href="/#contact" onClick={() => setMobileOpen(false)} className="px-4 py-3 font-semibold text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors text-sm">
             Contact Us
           </a>
-          <div className="pt-2 border-t border-slate-100 mt-1">
-            <Link to="/admin" onClick={() => setMobileOpen(false)} className="w-full py-3 bg-slate-900 text-white rounded-xl font-bold text-sm hover:bg-blue-600 transition-colors flex items-center justify-center gap-2">
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
-              Portal Login
-            </Link>
-          </div>
         </div>
       </div>
     </nav>
