@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { useContact } from '../context/ContactContext';
+import basicSyllabus from '../assets/Basic GIS & Remote Sensing.pdf';
+import advanceSyllabus from '../assets/Advance Diploma in GIS & Remote Sensing.pdf';
 
 const courses = [
   {
@@ -15,6 +17,7 @@ const courses = [
     accentBorder: 'border-blue-100',
     accentText: 'text-blue-600',
     accentBg: 'bg-blue-50',
+    syllabus: basicSyllabus,
     modules: [
       'Introduction to GIS & Remote Sensing',
       'Map Projections & Coordinate Systems',
@@ -61,6 +64,7 @@ const courses = [
     accentBorder: 'border-indigo-100',
     accentText: 'text-indigo-600',
     accentBg: 'bg-indigo-50',
+    syllabus: advanceSyllabus,
     modules: [
       'Advanced Spatial Analysis & Modeling',
       'Satellite Image Processing',
@@ -258,9 +262,15 @@ export default function Courses() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                     </svg>
                   </button>
-                  <button className="w-full sm:w-auto px-5 py-2.5 rounded-xl border border-slate-200 text-slate-600 font-semibold hover:border-slate-300 hover:bg-slate-50 transition-all duration-200 text-xs">
+                  <a
+                    href={course.syllabus}
+                    download
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto text-center px-5 py-2.5 rounded-xl border border-slate-200 text-slate-600 font-semibold hover:border-slate-300 hover:bg-slate-50 transition-all duration-200 text-xs"
+                  >
                     Download Syllabus
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
